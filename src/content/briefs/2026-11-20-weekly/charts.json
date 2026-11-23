@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01-index-ytd.png",
+    "caption": "S&P 500, Dow and Nasdaq Composite in 2026: all three gave back most of the year's gains in November, and the Nasdaq ended Friday below where it started the year (FactSet via WSJ).",
+    "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90"
+  },
+  {
+    "file": "02-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one month: $2.78/hr on the Nov 20 print, a new one-month low and −10.3% over the month (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "03-brent-futures-2026.png",
+    "caption": "Brent crude futures in 2026: a war spike above $110, a mid-year dip near $72, a pre-midterm peak near $117, and about $92 now (FactSet via WSJ).",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-new-charts-f84ad9d7"
+  },
+  {
+    "file": "04-anthropic-debut-day-indexes.png",
+    "caption": "S&P 500, Dow and Nasdaq intraday on Nov 19: early gains on Anthropic's open faded to losses of about 2% (FactSet via WSJ).",
+    "url": "https://www.wsj.com/livecoverage/anthropic-ipo-stock-market-today-11-19-2026/card/dow-leads-stocks-lower-after-anthropic-starts-trading-jv24jYbcrKM1TFFmALTz"
+  },
+  {
+    "file": "05-dollar-index.png",
+    "caption": "ICE US Dollar index since early 2024, marked with the election, tariffs, the Iran war and the first Fed hike since 2023; back near 104 midweek (LSEG via FT).",
+    "url": "https://www.ft.com/content/b8215e9c-bed2-49e8-a36f-6d7aca599bba"
+  },
+  {
+    "file": "06-ipo-class-of-2026.png",
+    "caption": "Average change from offer price for each year's 10 largest US IPOs, 2021–2026: the 2026 class was about −20% through Nov 12, the backdrop for Anthropic's debut (Bloomberg via FT).",
+    "url": "https://www.ft.com/content/7974acec-e378-4298-a1a7-2b16b00d8b32"
+  }
+]
