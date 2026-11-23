@@ -1,0 +1,12 @@
+[
+  {
+    "file": "wsj-01-datacenter-vs-housing-construction.png",
+    "caption": "US monthly new construction spending vs Dec 2023: data centers up about $6B a month, single-family and multifamily down about $2–2.5B (Commerce Dept., via WSJ).",
+    "url": "https://www.wsj.com/tech/ai/the-ai-build-out-is-sucking-up-resources-and-crowding-out-the-rest-of-the-economy-13143007"
+  },
+  {
+    "file": "prices-01-h100-1m.png",
+    "caption": "Ornn H100 compute index, one month: rebound to $2.91/hr off the Nov 19 low, still below the early-November peak (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
