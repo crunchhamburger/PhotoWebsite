@@ -1,0 +1,12 @@
+[
+  {
+    "file": "wsj-01-intraday-index-whipsaw.png",
+    "caption": "Dow, S&P 500 and Nasdaq intraday moves on Nov 25: Nasdaq down about 4.5% before recovering to −0.6% (FactSet, via WSJ).",
+    "url": "https://www.wsj.com/finance/stocks/wall-street-cant-seem-to-find-its-footing-in-the-chaos-of-the-new-ai-trade-b64564e0"
+  },
+  {
+    "file": "prices-01-h100-index-3m.png",
+    "caption": "Ornn H100 compute index, three months: $3.10/hr, up 5.8% on the week despite Thursday's dip (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]

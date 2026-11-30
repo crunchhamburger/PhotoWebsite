@@ -1,0 +1,12 @@
+[
+  {
+    "file": "wsj-01-nvidia-shares.png",
+    "caption": "Nvidia share price, Dec 2024 to Nov 23, 2026: peak near $233, slide to about $125, rebound to about $165 on Huang's return (FactSet, via WSJ).",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-24-2026/card/despite-huang-s-return-these-charts-suggest-the-ai-trade-is-months-past-its-prime-MCi23CZtIjEZTKOrQC8H"
+  },
+  {
+    "file": "prices-01-h100-3m.png",
+    "caption": "Ornn H100 compute index, three months: $3.03/hr, up 12.6% over the period but off the November highs (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]

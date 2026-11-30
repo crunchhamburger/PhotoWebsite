@@ -1,0 +1,12 @@
+[
+  {
+    "file": "prices-01-h100-index-3m.png",
+    "caption": "Ornn H100 compute index, three months: $3.19/hr, up about 15% from the Nov 20 low (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "wsj-01-asia-exports-yoy.png",
+    "caption": "Exports y/y for South Korea, Taiwan, Singapore and Japan, 2025 to late 2026: South Korea near +90% (CEIC, via WSJ).",
+    "url": "https://www.wsj.com/tech/ai/the-ai-boom-looks-alive-and-well-in-asia-59841697"
+  }
+]
