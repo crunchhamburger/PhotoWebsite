@@ -10,6 +10,9 @@
 //
 // Idempotent: unchanged files are skipped. Every episode is validated before anything is
 // copied; a bad frontmatter field or a missing MP3 stops the run with exit code 1.
+// With PODCAST_HOLD_MISSING_AUDIO=1 (set by the pipeline's publish-site.mjs), an episode whose MP3
+// isn't there yet is held back instead: it prints a `HELD <file>: <reason>` line, the other episodes
+// are imported, and the held one is picked up by a later run once its audio exists.
 //
 // Also copies each episode's full brief to src/content/briefs/, which the episode page shows:
 // the published brief page (<kind>/<date>-page.html, the same page the email links to) as
@@ -46,6 +49,7 @@ const dim = c(2), bold = c(1), green = c(32), red = c(31), yellow = c(33);
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const KINDS = ['daily', 'weekly'];
+const HOLD_MISSING_AUDIO = process.env.PODCAST_HOLD_MISSING_AUDIO === '1';
 
 if (!existsSync(SRC) || !statSync(SRC).isDirectory()) {
   console.error(red(`Market briefs folder not found: ${SRC}`));
@@ -284,6 +288,9 @@ function importBrief(ep) {
 // ---------- collect and validate ----------
 const episodes = [];
 const problems = [];
+const held = [];
+/** A missing MP3: held back (pipeline runs) or a problem that stops the run (default). */
+const missing = (msg) => (HOLD_MISSING_AUDIO ? held : problems).push(msg);
 
 for (const kind of KINDS) {
   const dir = join(SRC, kind);
@@ -307,14 +314,14 @@ for (const kind of KINDS) {
     }
     const mp3 = join(SRC, 'audio', fm.audio);
     if (!existsSync(mp3)) {
-      problems.push(`${label}: MP3 not found: ${relative(SRC, mp3)}`);
+      missing(`${label}: MP3 not found: ${relative(SRC, mp3)}`);
       continue;
     }
     let mp3Zh = null;
     if (fm.audio_zh) {
       mp3Zh = join(SRC, 'audio', fm.audio_zh);
       if (!existsSync(mp3Zh)) {
-        problems.push(`${label}: Chinese MP3 not found: ${relative(SRC, mp3Zh)}`);
+        missing(`${label}: Chinese MP3 not found: ${relative(SRC, mp3Zh)}`);
         continue;
       }
     }
@@ -322,7 +329,7 @@ for (const kind of KINDS) {
     if (fm.audio_zh_2) {
       mp3Zh2 = join(SRC, 'audio', fm.audio_zh_2);
       if (!existsSync(mp3Zh2)) {
-        problems.push(`${label}: second Chinese MP3 not found: ${relative(SRC, mp3Zh2)}`);
+        missing(`${label}: second Chinese MP3 not found: ${relative(SRC, mp3Zh2)}`);
         continue;
       }
     }
@@ -330,6 +337,9 @@ for (const kind of KINDS) {
     episodes.push({ label, file, mp3, mp3Zh, mp3Zh2, slug, kind, date, charts: fm.charts ?? [] });
   }
 }
+
+for (const h of held) console.log(yellow(`HELD ${h}`));
+if (held.length) console.log(yellow(`Held back ${held.length} episode${held.length === 1 ? '' : 's'} until ${held.length === 1 ? 'its' : 'their'} audio exists.`));
 
 if (problems.length) {
   console.error(red(bold(`Podcast import failed: ${problems.length} problem${problems.length === 1 ? '' : 's'}. Nothing was copied.`)));
