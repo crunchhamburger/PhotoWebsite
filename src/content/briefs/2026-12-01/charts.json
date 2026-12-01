@@ -1,0 +1,12 @@
+[
+  {
+    "file": "wsj-01-hyperscaler-bond-spreads.png",
+    "caption": "AI hyperscaler bond spreads vs the rest of the U.S. IG market, Feb 2025 to now: about 1.8 pts vs about 1.05 (JPMorgan, via WSJ).",
+    "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one month: $3.13/hr, +3.6% over the month (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
