@@ -1,0 +1,12 @@
+[
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one month: $2.87/hr after a one-day drop from about $3.13, −15.1% over the month (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "economist-01-china-ai-compute-sources.png",
+    "caption": "Where China's AI compute comes from, forecast for end-2026: domestic ~37%, remote access ~24%, smuggling ~21%, legal imports ~18% (Institute for Progress, via The Economist).",
+    "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard"
+  }
+]
