@@ -4,7 +4,7 @@
 //   - no research view pages or API code under dist/research or dist/api
 //   - no "/research" in the sitemap, RSS feed or robots allow-list
 //   - no images under dist/podcast (episode pages use SVG charts, not image files)
-//   - no file whose name looks like a pipeline screenshot (ft-01-…, wsj-02-…, bloomberg-01-…, prices-01-…)
+//   - no file whose name looks like a pipeline screenshot (ft-01-…, wsj-02-…, bloomberg-01-…, economist-01-…, semi-01-…, prices-01-…)
 //   - when ~/Market Briefs is present (local builds), no file in dist with the same bytes as any
 //     saved screenshot (staging/*/charts, weekly/*-charts)
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
@@ -16,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const SRC = process.env.MARKET_BRIEFS_DIR || join(homedir(), 'Market Briefs');
 const IMAGE = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif', '.avif']);
-const SCREENSHOT_NAME = /^(ft|wsj|cnbc|info|theinformation|bloomberg|bbg|prices|ornn|dram)-\d{2}-.+\.(png|jpe?g|webp)$/i;
+const SCREENSHOT_NAME = /^(ft|wsj|cnbc|info|theinformation|bloomberg|bbg|economist|semi|semianalysis|prices|ornn|dram)-\d{2}-.+\.(png|jpe?g|webp)$/i;
 
 function walk(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]));
