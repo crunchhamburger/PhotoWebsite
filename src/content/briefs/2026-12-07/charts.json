@@ -1,0 +1,17 @@
+[
+  {
+    "file": "bloomberg-01-bi-datacenter-capex-cut.png",
+    "caption": "Bloomberg Intelligence total data-centre capex, Oct 13 estimate vs now, 2026–30 ($bn): 2030 falls from $2,971bn to $2,485bn (Bloomberg Intelligence, via Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes"
+  },
+  {
+    "file": "prices-01-h100-3m.png",
+    "caption": "Ornn H100 compute index, three months: $2.85/hr, at the low end of the Oct–Dec range, −7.8% over three months (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "economist-01-sp500-earnings-by-sector.png",
+    "caption": "S&P 500 forecast 2026 earnings growth by sector: energy about +110%, IT about +60%, total about +33% (FactSet, via The Economist).",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
+  }
+]

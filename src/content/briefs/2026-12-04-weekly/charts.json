@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one month to Dec 2: $2.87/hr after an 8.3% one-day drop, −15.1% over the month (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "02-h100-index-1w.png",
+    "caption": "Ornn H100 compute index, one week to Dec 4: the drop to $2.87, a bounce to $2.98 and $2.92 on Friday (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "03-hyperscaler-bond-spreads.png",
+    "caption": "AI hyperscaler bond spreads vs the rest of the US investment-grade market, Feb 2025 to now: about 1.8 pts vs about 1.05 (JPMorgan, via WSJ).",
+    "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0"
+  },
+  {
+    "file": "04-china-ai-compute-sources.png",
+    "caption": "Where China's AI compute comes from, end-2026 forecast: domestic ~37%, remote access ~24%, smuggling ~21%, legal imports ~18% (Institute for Progress, via The Economist).",
+    "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard"
+  },
+  {
+    "file": "05-toolmakers-china-revenue.png",
+    "caption": "Chip-equipment makers' revenue from China, % of total, Jan–Sep 2026: Besi ~40%+, SCREEN ~35%, ASML ~19% (Bernstein, via The Economist).",
+    "url": "https://www.economist.com/business/2026/12/02/not-all-americas-new-chip-curbs-are-well-advised"
+  },
+  {
+    "file": "06-opec-capacity.png",
+    "caption": "OPEC+ crude production, capacity and target, 2025–26: capacity falls below target after the Iran war began (IEA, via The Economist).",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode"
+  }
+]
