@@ -1,0 +1,12 @@
+[
+  {
+    "file": "prices-01-h100-3m.png",
+    "caption": "Ornn H100 compute index, three months: $2.96/hr after a +3.86% daily bounce, +1.72% over three months (Ornn).",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "economist-01-taco-tariff-reaction.png",
+    "caption": "S&P 500 futures one hour after Trump tariff announcements: −3.2% after Liberation Day (Apr 2, 2025) vs −0.2% after the Nov 25, 2026 tariffs on 14 economies (The Economist; data from Databento).",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs"
+  }
+]
