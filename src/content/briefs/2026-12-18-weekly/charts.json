@@ -1,0 +1,32 @@
+[
+  {
+    "file": "01-h100-index-3m.png",
+    "caption": "Ornn H100 compute index, three months to Dec 18: $2.52/hr, the low of the window and −14.0% on the week.",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "02-nvidia-margin-provisions.png",
+    "caption": "Nvidia's quarterly gross margin with and without provision releases, against its guidance midpoint (WSJ analysis of filings).",
+    "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138"
+  },
+  {
+    "file": "03-hyperscaler-bond-issuance.png",
+    "caption": "Hyperscaler bond issuance volume and deal count, 2015–2026 YTD: 2026 is almost 4× 2025 (Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley"
+  },
+  {
+    "file": "04-follow-on-share-sales.png",
+    "caption": "US-listed follow-on share sales by year, 2006–2026: 2026 sets a record at $318B including ATMs (Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027"
+  },
+  {
+    "file": "05-singapore-banks-mcap.png",
+    "caption": "Market value of DBS, OCBC and UOB, May–December 2026: $44B lost since the mid-November chip curbs (Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow"
+  },
+  {
+    "file": "06-repo-funding-stress.png",
+    "caption": "SOFR, TGCR, RRP and IORB in 2026: repo rates jump above the Fed's reserve rate in Q4 (LSEG via FT Alphaville).",
+    "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7"
+  }
+]
