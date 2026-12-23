@@ -1,0 +1,12 @@
+[
+  {
+    "file": "bloomberg-01-pjm-reserve-margin.png",
+    "caption": "PJM's auctioned reserve margin falls to about 7% for 2029, against a target near 20%.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.79/hr, holding most of the rebound from the $2.52 low.",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
