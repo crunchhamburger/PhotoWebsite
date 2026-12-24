@@ -1,0 +1,22 @@
+[
+  {
+    "file": "ft-01-buybacks-ai-winners-vs-hyperscalers.png",
+    "caption": "Trailing 12-month buybacks: AI beneficiaries climb to about $170B while hyperscalers drop to about $44B (read off the chart).",
+    "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+  },
+  {
+    "file": "semi-02-asml-china-share.png",
+    "caption": "China's share of ASML equipment sales: a 41% peak in 2024, down to 19.0% in the first half of 2026.",
+    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+  },
+  {
+    "file": "semi-01-china-duvi-fleet.png",
+    "caption": "China's 343 imported ASML immersion scanners by year and model, with 90 arriving in 2024 and 89 in 2025.",
+    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.58/hr, down 7.5% in a day and close to the $2.52 low.",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
