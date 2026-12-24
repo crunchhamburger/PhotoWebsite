@@ -1,0 +1,32 @@
+[
+  {
+    "file": "prices-01-h100-index-3m.png",
+    "caption": "Ornn H100 compute index, three-month view: $2.52/hr, the low of the window.",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "wsj-01-nvidia-gross-margin-provisions.png",
+    "caption": "Nvidia's quarterly gross margin with and without provision releases, against its guidance midpoint (WSJ analysis of filings).",
+    "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138"
+  },
+  {
+    "file": "bloomberg-02-hyperscaler-bond-issuance.png",
+    "caption": "Hyperscaler bond issuance volume and deal count, 2015–2026 YTD: 2026 is almost 4× 2025.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/ai-bond-boom-may-hit-peak-next-year-says-morgan-stanley"
+  },
+  {
+    "file": "bloomberg-01-singapore-banks-mcap.png",
+    "caption": "Market value of DBS, OCBC and UOB, May–December 2026: $44B lost since the mid-November curbs.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow"
+  },
+  {
+    "file": "semi-01-china-puller-exports.png",
+    "caption": "China's crystal-puller exports to the US by month, Jul–Oct 2026: 2,102 units, $624M (SemiAnalysis ChipBook).",
+    "url": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards"
+  },
+  {
+    "file": "ft-01-funding-stresses.png",
+    "caption": "SOFR, TGCR, RRP and IORB in 2026: repo rates jump above the Fed's reserve rate in Q4 (LSEG via FT Alphaville).",
+    "url": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7"
+  }
+]
