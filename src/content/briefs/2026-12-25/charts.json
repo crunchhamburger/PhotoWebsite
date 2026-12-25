@@ -1,0 +1,27 @@
+[
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.65/hr, up from $2.58 but down 14.5% on the month.",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "bloomberg-01-ccc-spread-over-high-yield.png",
+    "caption": "CCC bond spread over the high-yield average, 2007–2026: about 800bp, close to its 2020 peak.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm"
+  },
+  {
+    "file": "ft-01-extra-fuel-cost-by-month.png",
+    "caption": "Extra fuel cost by month and fuel: crude peaks in October while LNG keeps climbing (November and December modelled).",
+    "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723"
+  },
+  {
+    "file": "ft-02-amazon-ad-revenue.png",
+    "caption": "Amazon advertising revenue, 2019–2026: from about $12B to an estimated $83B (read off the chart).",
+    "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+  },
+  {
+    "file": "wsj-02-big-tech-tangible-capital-employed.png",
+    "caption": "Tangible capital employed and operating profit at five tech giants: Apple grew profit without adding capital.",
+    "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa"
+  }
+]
