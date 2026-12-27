@@ -1,0 +1,37 @@
+[
+  {
+    "file": "01-h100-index-3m.png",
+    "caption": "Ornn H100 compute index, three months to Dec 27: $2.66/hr on Sunday, up from the $2.52 mid-December low but far below November's peak near $3.53.",
+    "url": "https://dashboard.ornnai.com/compute"
+  },
+  {
+    "file": "02-hyperscaler-cds.png",
+    "caption": "Cost of insuring AI borrowers' debt in 2026: Oracle passed 420bp in December before easing, and SpaceX passed 300bp (Bloomberg data via FT).",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+  },
+  {
+    "file": "03-pjm-reserve-margin.png",
+    "caption": "PJM's auctioned reserve margin falls to about 7% for 2029, against a target near 20% (Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target"
+  },
+  {
+    "file": "04-asml-china-share.png",
+    "caption": "China's share of ASML equipment sales: a 41% peak in 2024, down to 19% in the first half of 2026 (SemiAnalysis).",
+    "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+  },
+  {
+    "file": "05-buybacks.png",
+    "caption": "Trailing 12-month buybacks: AI beneficiaries climb while hyperscalers cut back (FT).",
+    "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+  },
+  {
+    "file": "06-value-vs-growth.png",
+    "caption": "Russell 1000 Value minus Growth, yearly change, 1998–2026: value's best relative year since 2000 (Bloomberg data via FT).",
+    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc"
+  },
+  {
+    "file": "07-ccc-spread.png",
+    "caption": "CCC bond spread over the high-yield average, 2007–2026: about 800bp, close to its 2020 peak (Bloomberg).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm"
+  }
+]
