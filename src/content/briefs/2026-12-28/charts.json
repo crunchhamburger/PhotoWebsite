@@ -1,0 +1,17 @@
+[
+  {
+    "file": "bloomberg-01-sp500-yearly-gains.png",
+    "caption": "S&P 500 yearly change, 2000–2026: heading for a fourth straight gain, the longest run since 2003–07, with each gain smaller than the last.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"
+  },
+  {
+    "file": "ft-01-china-infrastructure-by-sector.png",
+    "caption": "China fixed-asset investment by infrastructure sector, January–November: internet services +49.7%, overall −6%.",
+    "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.66/hr, flat since Thursday and down 15% over the month.",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
