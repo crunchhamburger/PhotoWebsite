@@ -1,0 +1,32 @@
+[
+  {
+    "file": "ft-01-big-tech-capex-share.png",
+    "caption": "Capex by Amazon, Microsoft, Alphabet, Meta and Oracle against the rest of the S&P 500, 2019–2027. The five pass half the total in 2027 (analyst estimates for the fourth quarter of 2026 and for 2027).",
+    "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55"
+  },
+  {
+    "file": "ft-02-hyperscaler-cds.png",
+    "caption": "CDS spreads in 2026 for Oracle, SpaceX, Broadcom, Nvidia, Meta and Alphabet. Oracle peaked above 420 bp and has since eased.",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+  },
+  {
+    "file": "bloomberg-01-samsung-quarterly.png",
+    "caption": "Samsung Electronics' quarterly share-price change since 2000: the latest quarter (−34%) is the worst in 26 years.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+  },
+  {
+    "file": "wsj-01-data-center-construction.png",
+    "caption": "Monthly US data center construction spending since 2022: from about $1B to nearly $9B.",
+    "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a"
+  },
+  {
+    "file": "bloomberg-02-hk-ipo-proceeds.png",
+    "caption": "Hong Kong IPO proceeds by year, 2010–2026: $53B in 2026, the most since 2010.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.68/hr, down 14% over the month.",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
