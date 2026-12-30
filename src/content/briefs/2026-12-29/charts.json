@@ -1,0 +1,27 @@
+[
+  {
+    "file": "info-01-data-centers-ran-late.png",
+    "caption": "Data center projects expected in 2026: planned against actual or estimated opening dates. Nearly all ran late, and seven of 19 phases aren't online yet.",
+    "url": "https://www.theinformation.com/articles/12-charts-explain-2026"
+  },
+  {
+    "file": "wsj-01-record-issuance.png",
+    "caption": "US stock and corporate bond issuance, 2005–2026: a record $3.2T, above the 2020 peak (through Dec 21).",
+    "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6"
+  },
+  {
+    "file": "bloomberg-02-kospi-2026.png",
+    "caption": "Kospi in 2026: a June record, a long slide, and a record 11 trading halts.",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale"
+  },
+  {
+    "file": "bloomberg-01-eps-growth-2027.png",
+    "caption": "Earnings growth, 2022–2027: the S&P 500 slows from about 30% to 19%, the Stoxx Europe 600 from 20% to 8.9% (2026 and 2027 are estimates).",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies"
+  },
+  {
+    "file": "prices-01-h100-index-1m.png",
+    "caption": "Ornn H100 compute index, one-month view: $2.62/hr, down 18% over the month.",
+    "url": "https://dashboard.ornnai.com/compute"
+  }
+]
