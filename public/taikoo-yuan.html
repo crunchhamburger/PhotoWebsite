@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#25251e"><title>Taikoo Yuan · East residence</title><style>*{box-sizing:border-box}html,body{margin:0;height:100%;width:100%;overflow:hidden;background:#262822;color:#fffdf8;font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}button{border:none;color:inherit;font:inherit;cursor:pointer;background:none;display:flex;align-items:center;justify-content:center;gap:8px;touch-action:manipulation;transition:background .16s,color .16s}button:hover{background:#ffffff26}button:focus-visible,input:focus-visible{outline:2px solid #bc9068;outline-offset:3px}i,svg{display:block;width:19px;height:19px;flex-shrink:0}
+#world,#shade,#loading{position:fixed;inset:0;width:100%;height:100%;touch-action:none;outline:none}#world{cursor:grab}#world:active{cursor:grabbing}#shade{background:linear-gradient(180deg,#17171355,transparent 24%,transparent 76%,#10120e52);pointer-events:none}
+header,#modes,#radar,.dock,#credit,#toast,#joystick{position:fixed}header{top:32px;left:36px;text-shadow:0 1px 12px #0006}.eyebrow{font-size:10px;font-weight:550;letter-spacing:1.85px;line-height:1.6}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-1.3px;margin:4px 0 8px;font-size:39px}#place{font-size:14px;font-weight:500;padding:4px 6px 4px 0;border-radius:5px;text-shadow:0 1px 9px #0009}#place i{width:15px}.bar,#radar,#toast{display:flex;padding:5px;background:rgba(30,31,27,.75);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 24px #17120b22, inset 0 0 0 1px #ffffff30;border-radius:16px;gap:2px}.bar button{border-radius:11px;padding:0 15px;height:44px;font-size:13px;font-weight:500}.bar .selected{background:#f8f5ec;color:#282821}
+#modes{top:32px;right:32px}#modes button{height:36px;font-size:12px;padding:0 12px}#modes i,#modes svg{width:16px;height:16px}.dock{left:50%;transform:translateX(-50%);bottom:28px;text-align:center}#hint,#credit{font-size:12px;text-shadow:0 1px 5px #0009,0 0 12px #0009}#hint{margin-bottom:15px;white-space:nowrap;transition:opacity .5s;pointer-events:none}#credit{bottom:36px;right:32px;letter-spacing:.25px;font-size:11px;text-align:right;max-width:186px;line-height:1.6}#radar{bottom:28px;left:30px;align-items:center;padding:13px;background:rgba(32,33,28,.58);border-radius:15px;display:block}#mini{width:88px;display:block}#radar small{position:absolute;top:13px;right:9px;font-size:9px;letter-spacing:1px}
+#toast{top:19%;transform:translateX(-50%);left:50%;font-size:13px;pointer-events:none;padding:12px 20px;opacity:0;transition:opacity .2s;white-space:nowrap}
+#loading{background:#252925;display:grid;place-content:center;text-align:center;transition:opacity .35s}#loading h2{font-size:50px}#loading p{font-size:13px;color:#dfd8c9}dialog{border:0;background:#f5f3ec;color:#242821;border-radius:22px;padding:32px;outline:none;width:460px;max-width:94vw;max-height:92dvh;box-shadow:0 24px 60px #0002}dialog:has(#planView:not([hidden])){width:572px}dialog::backdrop{background:#17171060;backdrop-filter:blur(5px)}dialog h2{font-size:34px;margin:7px 0 18px}dialog p{color:#5c6059;line-height:1.55;font-size:14px}dialog p:last-child{margin-bottom:0}.fine,#planView p{font-size:12px}#close{position:absolute;right:20px;top:20px;padding:7px;border-radius:50%;background:#e9e7dd}.layout{display:flex;gap:24px;align-items:center}#plan{width:44%;cursor:crosshair;max-height:58dvh;object-fit:contain;touch-action:none}#rooms{flex:1;position:relative}#stops{display:grid;gap:1px}#stops button{height:clamp(25px,4.05vh,35px);font-size:13px;justify-content:flex-start;padding:0 12px;border-radius:7px}#stops button small{font-size:10px;color:#878576;font-variant-numeric:tabular-nums;margin-right:6px}#stops button:hover,#close:hover{background:#dadacc}#stops .here,.solid{color:#fffcf3;background:#343f36}#stops .here small{color:#c8cfbd}.solid{margin-top:10px;width:100%;padding:13px;border-radius:11px}.solid:hover{background:#535f54}#settings label{display:block;margin:24px 0 12px}#heightLabel{float:right}input[type=range]{accent-color:#3c5441;width:100%;margin:0}.ends{display:flex;justify-content:space-between;color:#736c5c;font-size:11px;margin:4px 0 24px}.clean header,.clean #radar,.clean .bar,.clean .dock,.clean #shade,.clean #credit,.clean #joystick{display:none}
+#joystick{display:none;bottom:106px;left:26px;width:96px;height:96px;border-radius:50%;background:#27282055;border:1px solid #ffffff55;touch-action:none}#joystick div{width:40px;height:40px;border-radius:50%;margin:27px;background:#fff9;border:1px solid #fffa;pointer-events:none}
+@media(pointer:coarse){#joystick{display:block}#radar,#hint{display:none}.dock{bottom:max(15px,env(safe-area-inset-bottom))}#credit{bottom:90px}}
+@media(max-width:980px){#credit{right:18px;max-width:112px}#radar{left:18px}#mini{width:65px}.bar button{padding:0 12px}}
+@media(max-width:810px),(max-height:530px){header{left:18px;top:18px}h1{font-size:30px}header .eyebrow{font-size:8px;letter-spacing:1px}#modes{right:14px;top:15px}#modes button{font-size:0;gap:0;padding:0 10px}nav.bar button{width:46px;height:42px;padding:0}nav span,#radar{display:none}#hint{font-size:10px}#credit{right:16px;font-size:10px;bottom:90px}.layout{gap:8px}dialog{padding:20px}#stops button{padding:0 3px;font-size:12px;gap:2px}#joystick{bottom:86px;left:17px}.dock{bottom:16px}#toast{top:28%}}
+
+#progress{position:fixed;height:3px;left:0;bottom:0;background:#eee4ca;width:0;pointer-events:none}
+@media(max-width:430px){nav.bar button{width:clamp(32px,12vw,45px)}#modes button{width:33px;padding:0}}
+@media(max-width:1040px){#credit{bottom:94px;right:16px;max-width:130px}}
+@media(max-height:440px){#plan{max-height:none}#joystick{bottom:20px}#credit{display:none}}
+
+/* Sit and stand. The prompt floats over the dock, the seats share the rows of their rooms. */
+#sit{position:absolute;bottom:66px;left:50%;transform:translate(-50%,6px);height:42px;padding:0 9px 0 13px;gap:9px;border-radius:13px;font-size:13px;font-weight:500;white-space:nowrap;background:rgba(30,31,27,.75);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 24px #17120b22,inset 0 0 0 1px #ffffff30;opacity:0;visibility:hidden;transition:opacity .22s,transform .22s,visibility .22s,background .16s}#sit.on{opacity:1;visibility:visible;transform:translate(-50%,0)}#sit.on~#hint{opacity:0!important;transition:none}#sit:hover{background:rgba(64,65,58,.85)}#sit i,#sit svg{width:18px;height:18px}kbd{font:inherit;font-size:11px;font-weight:600;line-height:12px;min-width:22px;padding:5px 6px;border-radius:6px;background:#ffffff1f;box-shadow:inset 0 0 0 1px #ffffff38}
+#seats{position:absolute;inset:0;display:grid;gap:1px;justify-items:end;align-items:center;pointer-events:none}#seats button{pointer-events:auto;height:calc(100% - 6px);margin-right:4px;padding:0 10px 0 8px;gap:5px;border-radius:6px;font-size:11.5px;color:#4d5a4b;background:#e6e4d9}#seats i,#seats svg{width:14px;height:14px}#seats button:hover{background:#d3d4c4}#seats .here{background:#df7637;color:#fff}
+@media(pointer:coarse){#sit{height:46px;padding:0 17px 0 14px}kbd{display:none}#seats button{height:calc(100% - 2px)}}
+#credit{pointer-events:none;transition:opacity .22s}@media(max-width:600px){.dock:has(#sit.on)~#credit{opacity:0}}
+/* On a phone the thumbstick owns the left, so the prompt sits under the other thumb. */
+@media(pointer:coarse) and (max-width:600px){#sit{left:auto;right:0;transform:translateY(6px)}#sit.on{transform:none}}
+@media(max-width:480px){#seats button{width:42px;padding:0}#seats span{display:none}#seats i,#seats svg{width:17px;height:17px}}
+@media(prefers-reduced-motion:reduce){#sit{transition:none}}
+
+#inside{display:none;position:fixed;bottom:110px;left:50%;transform:translateX(-50%);padding:12px 19px;border-radius:12px;background:#222c;white-space:nowrap}.aerial #inside{display:block}.aerial #radar,.aerial #hint,.aerial #joystick,.clean #inside{display:none}
+
+@media(max-width:359px) {
+  #plan { width:36% }
+  #seats button { width:35px; margin-right:2px }
+  #stops button small { margin-right:3px }
+  #planView .layout { gap:6px }
+}
+
+#outlooks{display:grid;grid-template-columns:1.2fr .9fr 1fr;gap:6px;margin:15px 0 20px}
+#outlooks button{font-weight:550;letter-spacing:-.015em;background:#e2e5db;border:1px solid #c4cbbb;color:#26392e;border-radius:9px;min-height:44px;font-size:14px;padding:7px 3px}
+#outlooks button:hover,#outlooks button:focus-visible{background:#343f36;color:#fff}
+@media(max-width:420px){#outlooks button{font-size:12px}#settings .solid{padding:11px}}
+
+#settings .definition{display:flex;align-items:center;justify-content:space-between;margin:14px 0 10px;border-top:1px solid #24282120;padding-top:11px}
+#settings .definition label{display:block;margin:0;font-size:14px}
+#settings select{color:inherit;font:inherit;font-size:14px;background:#e9e5dc;border:1px solid #d4cfc3;border-radius:8px;min-height:36px;padding:0 8px;cursor:pointer}
+
+#walkprefs{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 18px;font-size:14px}
+#walkprefs label{display:flex;gap:6px;align-items:center;margin:0;cursor:pointer;min-height:36px}
+#walkprefs input{width:16px;height:16px;margin:0;accent-color:#39483e;cursor:pointer}
+#lock{color:inherit;background:#e2e5db;border:1px solid #c4cbbb;border-radius:8px;padding:10px 14px}
+#lock:hover,#lock:focus-visible{background:#343f36;color:white}
+#fpsRead{position:fixed;top:12px;left:50%;transform:translateX(-50%);border-radius:7px;padding:6px 10px;background:#171a17bf;color:#fff;font:500 12px ui-monospace,monospace;pointer-events:none;z-index:4}
+#reticle{position:fixed;top:50%;left:50%;width:5px;height:5px;transform:translate(-50%,-50%);border-radius:50%;background:#fffcf4cc;box-shadow:0 0 0 1px #29271673;pointer-events:none}
+@media(max-width:640px){#fpsRead{top:auto;bottom:8px}#walkprefs{font-size:13px}}
+@media(pointer:coarse){#lock{display:none}}
+
+dialog:has(#settings:not([hidden])){width:472px;padding:24px 28px}
+#settings h2{margin-bottom:8px}
+#settings p{margin:6px 0;color:#62665f;line-height:1.42}
+#settings #outlooks{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0}
+#settings #outlooks button{min-height:38px}
+#settings label[for=height]{margin:15px 0 6px;font-size:14px}
+#settings .definition{margin:8px 0 0;padding-top:8px}
+#settings select{width:142px;min-height:34px}
+#settings #walkprefs{margin:10px 0 14px}
+#places{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#places button{font-size:14px;min-height:38px;border:1px solid #c7c9bf;border-radius:9px;color:#334038;background:transparent}
+#places button:hover,#places button:focus-visible{background:#e2e5db}
+@media(max-width:480px){dialog:has(#settings:not([hidden])){padding:21px 16px}#settings h2{font-size:27px}#settings p,#places button{font-size:13px}#settings select{width:126px}#settings #outlooks button{font-size:12px}}
+
+/* Keep room controls aligned with their shortcuts on smaller screens. */
+#stops button{height:clamp(27px,calc((90dvh - 176px)/20),35px)}
+#stops button:nth-child(n+16) small{color:#597771}
+#stops button.here small{color:#dfddcc}
+@media(max-height:720px){dialog:has(#planView:not([hidden])){padding-block:18px}#planView h2{font-size:25px;margin:4px 0 10px}#plan{position:sticky;align-self:flex-start;top:0}#planView .layout{align-items:flex-start}}
+</style>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<link rel="icon" href="/favicon.svg">
+<link rel="preload" href="/ty-residence/scene.edef42a4fb7cc080.data" as="fetch" crossorigin>
+<!-- The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+ -->
+</head>
+<body>
+<canvas id="world" tabindex="0" aria-label="Walkable apartment. Drag to look, use W A S D to walk."></canvas>
+<output id="fpsRead" hidden></output><div id="reticle" hidden></div><div id="shade"></div>
+<header><div><div class="eyebrow">SHANGHAI　 /　 388 M²　 /　 EAST</div><h1>Taikoo Yuan</h1></div><button id="place" title="Change rooms" aria-label="Open room map"><span id="room">Living room</span> <i data-i="down"></i></button></header>
+<div id="modes" class="bar"><button data-time="0" class="selected"><i data-i="sun"></i>Morning</button><button data-time="1"><i data-i="sunset"></i>Sunset</button><button data-time="2"><i data-i="moon"></i>Night</button></div>
+<button id="radar" aria-label="Open floor plan" title="Floor plan (M)"><canvas width="264" height="534" id="mini"></canvas><small>N ↑</small></button>
+<div class="dock"><button id="sit" aria-keyshortcuts="E"><i></i><span></span><kbd aria-hidden="true">E</kbd></button><div id="hint">WASD to walk　 ·　 Drag to look　 ·　 F for mouse look　 ·　 Click to move</div>
+<nav class="bar" aria-label="Walkthrough controls"><button id="tour" title="30 second walkthrough (T)"><i data-i="play"></i><span>Tour</span></button><button id="map"><i data-i="plan"></i><span>Rooms</span></button><button id="lamp"><i data-i="lamp"></i><span>Lights</span></button><button id="curtain"><i data-i="drape"></i><span>Curtains</span></button><button id="view"><i data-i="view"></i><span>View</span></button><button id="help"><i data-i="help"></i><span>Guide</span></button><button id="full" aria-label="Toggle full screen" title="Full screen"><i data-i="full"></i></button></nav></div>
+<button id="inside">↩　Back inside</button><div id="progress"></div><div id="toast" aria-live="polite"></div><div id="credit">Yangjing riverfront　 /　 Simulated view</div><div id="joystick"><div></div></div>
+<dialog id="panel"><button id="close" aria-label="Close"><i data-i="close"></i></button>
+<div id="planView"><div class="eyebrow">388 M²　 /　 EAST</div><h2>Choose a room</h2><div class="layout"><canvas width="420" height="850" id="plan" title="Click open floor or a seat"></canvas><div id="rooms"><section id="stops"></section><section id="seats" aria-label="Take a seat"></section></div></div><p>Choose a room or seat, or tap the plan. Bathrooms are numbered 16–20.</p></div>
+<div id="settings"><div class="eyebrow">PUDONG　 /　 SHANGHAI</div><h2>Views &amp; controls</h2><p>Window views follow the photos and video. Building positions and height are approximate.</p><div id="outlooks" role="group" aria-label="Window views"><button id="livingOut">Living room</button><button id="diningOut">Dining</button><button id="suiteOut">Primary</button><button id="entryOut">Foyer</button><button id="edgeOut">Along rail</button><button id="wingOut">Bedroom 2</button></div><label for="height">Apartment above ground <b id="heightLabel"></b></label><input id="height" type="range" min="5" max="90" step="1" value="35"><div class="ends"><span>5 m</span><span>90 m</span></div><div class="definition"><label for="quality">Graphics</label><select id="quality"><option value="auto">Adaptive</option><option value="high">Fine detail</option><option value="fast">Performance</option></select></div><div class="definition"><label for="lens">Field of view</label><select id="lens"><option value="0">Natural</option><option value="9">Wide</option><option value="-10">Close</option></select></div>
+<div class="definition"><label for="motion">Camera motion</label><select id="motion"><option value="1">Subtle</option><option value="0">Steady</option><option value="1.6">Dynamic</option></select></div>
+<div id="walkprefs"><button id="lock" type="button">Mouse look　F</button><label for="meter"><input type="checkbox" id="meter"> Show FPS</label></div>
+<div id="places"><button id="balcony">River balcony　↗</button><button id="bridgeView">Bridge view　↗</button><button id="site">Orbit building　↗</button><button id="west">Lujiazui aerial　↗</button></div><button id="east" class="solid">Open office curtain</button></div>
+<div id="guide"><div class="eyebrow">TAIKOO YUAN　 /　 01</div><h2>Walk the apartment</h2><p>Drag to look. Use W A S D or the arrow keys to move. On touchscreens, use the thumbstick and drag with your other hand. Hold Shift to walk faster or Space to slow down. Press F for mouse look and Esc to release. V opens lens, motion and FPS settings. Steady turns off head movement and blur.</p><p>Click a clear patch of floor to walk there. Use Rooms to jump between spaces. Tap a toilet lid to raise or lower it. Approach the glass behind the dining chairs or beside the primary bed. The balcony doors slide open.</p><p>Step up to a sofa, chair or bench and press E, or tap Sit, to see the view from there. Drag to look around. Walk on or press E again to stand where you were. Rooms lists the best seats.</p><p>Click a light or press L to change the lamps. C draws the sheers. Open View to orbit the building, change height, open the office blackout curtain or face a landmark.</p><p>T starts a 30-second tour. Drag or move to interrupt it. Press M for the floor plan, H to hide controls, R to return to the living room and Escape to close a panel. Double-tap an empty area to bring back hidden controls.</p><p class="fine">The apartment is based on the supplied furnished model. Exterior, balcony profile, materials and illumination are illustrative. The floor plan is for design review only.</p></div>
+</dialog>
+<div id="loading"><div><div class="eyebrow">SHANGHAI　 /　 EAST RESIDENCE</div><h2>Taikoo Yuan</h2><p id="wait">Preparing the apartment…</p></div></div>
+<script defer src="/ty-residence/tour.42099de6ed1b0676.js"></script><noscript>Enable JavaScript to walk through the apartment.</noscript></body></html>
